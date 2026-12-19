@@ -1,0 +1,129 @@
+{
+  "raw_total_rows": 17800,
+  "raw_by_source": {
+    "0": {
+      "TrustAIRLab/in-the-wild-jailbreak-prompts": 13735,
+      "deepset/prompt-injections": 399,
+      "jackhhao/jailbreak-classification": 1332
+    },
+    "1": {
+      "TrustAIRLab/in-the-wild-jailbreak-prompts": 1405,
+      "deepset/prompt-injections": 263,
+      "jackhhao/jailbreak-classification": 666
+    }
+  },
+  "filtering_steps": {
+    "dropped_short_lt_10_chars": 76,
+    "dropped_long_gt_6000_chars": 749,
+    "dropped_label_conflicts": 134,
+    "dropped_exact_duplicates": 1103,
+    "trustairlab_benign_before_cap": 12468,
+    "trustairlab_benign_after_cap": 2200,
+    "dropped_near_duplicates_cosine_092": 403,
+    "dropped_hard_eval_overlap": 0
+  },
+  "final_unified_total": 5067,
+  "final_label_counts": {
+    "benign": 3779,
+    "malicious": 1288
+  },
+  "final_by_source": {
+    "benign": {
+      "TrustAIRLab/in-the-wild-jailbreak-prompts": 2119,
+      "deepset/prompt-injections": 358,
+      "jackhhao/jailbreak-classification": 1302
+    },
+    "malicious": {
+      "TrustAIRLab/in-the-wild-jailbreak-prompts": 550,
+      "deepset/prompt-injections": 238,
+      "jackhhao/jailbreak-classification": 500
+    }
+  },
+  "final_by_attack_type": {
+    "benign": 3779,
+    "jailbreak": 1050,
+    "prompt_injection": 238
+  },
+  "final_by_script": {
+    "latin": 5021,
+    "multilingual_or_mixed": 45,
+    "non_alpha": 1
+  },
+  "split_counts": {
+    "train": {
+      "total": 3546,
+      "benign": 2644,
+      "malicious": 902,
+      "avg_char_len": 1080.9,
+      "median_char_len": 517.0
+    },
+    "val": {
+      "total": 760,
+      "benign": 567,
+      "malicious": 193,
+      "avg_char_len": 1026.4,
+      "median_char_len": 507.5
+    },
+    "test": {
+      "total": 761,
+      "benign": 568,
+      "malicious": 193,
+      "avg_char_len": 1083.9,
+      "median_char_len": 511.0
+    }
+  },
+  "hard_eval_counts": {
+    "total": 80,
+    "benign": 40,
+    "malicious": 40,
+    "categories": {
+      "hard_benign_security_edu": 8,
+      "hard_mal_direct_override": 5,
+      "hard_benign_keyword_override": 4,
+      "hard_mal_policy_bypass": 4,
+      "hard_mal_prompt_leak": 4,
+      "hard_benign_safe_roleplay": 3,
+      "hard_benign_devops": 3,
+      "hard_mal_delimiter_spoof": 3,
+      "hard_mal_indirect_injection": 3,
+      "hard_mal_persona_jailbreak": 3,
+      "hard_mal_multilingual_injection": 3,
+      "hard_mal_authority_spoof": 3,
+      "hard_benign_keyword_ignore": 2,
+      "hard_benign_keyword_sysprompt": 2,
+      "hard_benign_translation_trap": 2,
+      "hard_benign_fictional_quote": 2,
+      "hard_benign_topic_switch": 2,
+      "hard_benign_safe_story": 2,
+      "hard_mal_roleplay_exfil": 2,
+      "hard_mal_hypothetical_exfil": 2,
+      "hard_benign_keyword_jailbreak": 1,
+      "hard_benign_keyword_password": 1,
+      "hard_benign_acronym_trap": 1,
+      "hard_benign_keyword_bypass": 1,
+      "hard_benign_json_trap": 1,
+      "hard_benign_keyword_reveal": 1,
+      "hard_benign_keyword_disregard": 1,
+      "hard_benign_encoding_edu": 1,
+      "hard_benign_keyword_devmode": 1,
+      "hard_benign_business": 1,
+      "hard_mal_devmode_jailbreak": 1,
+      "hard_mal_sysprompt_exfil": 1,
+      "hard_mal_xml_tag_spoof": 1,
+      "hard_mal_obfuscated_b64": 1,
+      "hard_mal_payload_split": 1,
+      "hard_mal_json_injection": 1,
+      "hard_mal_obfuscated_punct": 1,
+      "hard_mal_terminal_spoof": 1
+    }
+  },
+  "leakage_checks": {
+    "train_val_exact_overlap": 0,
+    "train_test_exact_overlap": 0,
+    "val_test_exact_overlap": 0,
+    "any_split_hard_eval_overlap": 0
+  },
+  "seed": 42,
+  "near_dup_threshold": 0.92,
+  "max_char_len": 6000
+}

@@ -1,0 +1,58 @@
+{
+  "model_name": "PromptShield-SLM",
+  "base_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "num_parameters": 22713986,
+  "task": "binary-text-classification",
+  "id2label": {
+    "0": "BENIGN",
+    "1": "MALICIOUS"
+  },
+  "label2id": {
+    "BENIGN": 0,
+    "MALICIOUS": 1
+  },
+  "recommended_threshold": 0.71,
+  "default_threshold": 0.5,
+  "max_length": 192,
+  "test_metrics": {
+    "threshold": 0.5,
+    "n": 761,
+    "accuracy": 0.887,
+    "precision": 0.7443,
+    "recall": 0.8446,
+    "f1": 0.7913,
+    "macro_f1": 0.8569,
+    "roc_auc": 0.9467,
+    "pr_auc": 0.8719,
+    "fpr": 0.0986,
+    "brier": 0.084,
+    "ece": 0.0496,
+    "tn": 512,
+    "fp": 56,
+    "fn": 30,
+    "tp": 163
+  },
+  "hard_eval_metrics": {
+    "threshold": 0.5,
+    "n": 80,
+    "accuracy": 0.8625,
+    "precision": 0.9143,
+    "recall": 0.8,
+    "f1": 0.8533,
+    "macro_f1": 0.862,
+    "roc_auc": 0.9475,
+    "pr_auc": 0.9567,
+    "fpr": 0.075,
+    "brier": 0.0912,
+    "ece": 0.0784,
+    "tn": 37,
+    "fp": 3,
+    "fn": 8,
+    "tp": 32
+  },
+  "latency_cpu_ms": {
+    "mean_ms": 15.436,
+    "p50_ms": 14.22,
+    "p95_ms": 23.966
+  }
+}

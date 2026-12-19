@@ -1,0 +1,26 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.5383,
+    "val_f1": 0.764,
+    "val_acc": 0.8724,
+    "val_roc_auc": 0.9191,
+    "epoch_seconds": 566.3
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.2941,
+    "val_f1": 0.7762,
+    "val_acc": 0.8763,
+    "val_roc_auc": 0.9259,
+    "epoch_seconds": 535.3
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.2121,
+    "val_f1": 0.7841,
+    "val_acc": 0.8855,
+    "val_roc_auc": 0.9285,
+    "epoch_seconds": 462.3
+  }
+]

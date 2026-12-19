@@ -1,0 +1,9 @@
+{
+  "title": "PromptShield Unified: Prompt Injection & Jailbreak Dataset",
+  "id": "YOUR_KAGGLE_USERNAME/promptshield-unified",
+  "licenses": [
+    {
+      "name": "apache-2.0"
+    }
+  ]
+}
